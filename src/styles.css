@@ -1,4 +1,67 @@
 /* styles.css */
-body {
-  background-color: rebeccapurple;
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background-image: url(images/jason-leung-poI7DelFiVA-unsplash.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+header {
+  --border-thickness: 2px;
+
+  width: calc(100vw - 2*var(--border-thickness));
+
+  background-color: rgba(220,50,50, 0.8);
+
+  border-style: solid;
+  border-color: rgba(0,0,0,0.8);
+  border-width: var(--border-thickness);
+  border-radius: 1rem 1rem 5rem 5rem;
+
+  box-shadow: inset 0 0 0.5rem darkgray;
+
+  display: flex;
+  justify-content: center;
+}
+
+nav {
+  width: 70%;
+
+  display: flex;
+  flex-direction: row;
+
+  justify-content: center;
+}
+
+.nav-button {
+  --border-thickness: 2px;
+
+  width: 10rem;
+  height: 3rem;
+
+  margin: 0;
+  margin-right: calc(-1*var(--border-thickness));
+
+  background-color: rgba(0,0,0,0);
+
+  border-style: solid;
+  border-color: black;
+  border-top: none;
+  border-bottom: none;
+
+  font-size: 1.5rem;
+}
+
+.nav-button:hover {
+  background-color: rgba(0,0,0,0.1);
+}
+
+.nav-button:active {
+  background-color: rgba(0,0,0,0.2);
 }
