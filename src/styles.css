@@ -1,4 +1,10 @@
 /* styles.css */
+
+
+
+/* Basic styles for page, layout, and background */
+
+
 * {
   margin: 0;
   padding: 0;
@@ -22,6 +28,10 @@ body {
 
   align-items: center;
 }
+
+
+
+/* Styles for the nav section displayed at top of page */
 
 header {
   --border-thickness: 2px;
@@ -81,6 +91,13 @@ nav {
   background-color: rgba(255, 255, 255, 0.2);
 }
 
+
+/* 
+Styles for content div, using consistent styling across pages 
+All pages are split into sections with semantic html elements
+Element classes have which pages use them specified above their styles
+*/
+
 #content {
   margin-bottom: 2rem;
   margin-top: 8rem;
@@ -120,6 +137,7 @@ section:last-child {
   margin-bottom: 0;
 }
 
+/* Used in: Home */
 .page-header {
   margin-bottom: 2rem;
 
@@ -127,12 +145,14 @@ section:last-child {
   text-align: center;
 }
 
+/* Used in: Home */
 .main-image {
   width: max(40%, 20rem);
 
   mask-image: radial-gradient(ellipse, black 40%, transparent 100%);
 }
 
+/* Used in: Home */
 .sub-header {
   margin-bottom: 1rem;
 
@@ -140,6 +160,7 @@ section:last-child {
   text-align: center;
 }
 
+/* Used in: Home */
 .description {
   font-size: clamp(1.2rem, 1.5vw, 2rem);
   text-align: center;
