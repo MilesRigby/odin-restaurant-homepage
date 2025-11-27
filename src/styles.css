@@ -31,6 +31,8 @@ header {
 
   width: calc(100% - 2*var(--border-thickness));
 
+  z-index: 1;
+
   background-color: rgb(0, 0, 0);
 
   border-style: solid;
@@ -54,7 +56,7 @@ nav {
 .nav-button {
   --border-thickness: 2px;
 
-  width: 10rem;
+  width: min(10rem, 25vw);
   height: 3rem;
 
   margin: 0;
@@ -80,11 +82,13 @@ nav {
 }
 
 #content {
-  min-height: 20rem;
-  min-width: 65%;
-
+  margin-bottom: 2rem;
   margin-top: 8rem;
   padding: 5%;
+
+  min-height: 20rem;
+  width: 65%;
+  max-width: 70rem;
 
   background-color: rgba(0, 0, 0, 0.90);
 
@@ -95,4 +99,48 @@ nav {
 
   border-width: 10px;
   border-radius: 2rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  color: white;
+}
+
+section:nth-child(n) {
+  margin-bottom: 5vw;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+}
+
+section:last-child {
+  margin-bottom: 0;
+}
+
+.page-header {
+  margin-bottom: 2rem;
+
+  font-size: clamp(2rem, 4vw, 7rem);
+  text-align: center;
+}
+
+.main-image {
+  width: max(40%, 20rem);
+
+  mask-image: radial-gradient(ellipse, black 40%, transparent 100%);
+}
+
+.sub-header {
+  margin-bottom: 1rem;
+
+  font-size: clamp(1.5rem, 3vw, 4rem);
+  text-align: center;
+}
+
+.description {
+  font-size: clamp(1.2rem, 1.5vw, 2rem);
+  text-align: center;
 }
