@@ -11,6 +11,8 @@ const aboutPage = () => {
     const placeHolder = document.createElement("p");
     placeHolder.innerText = "ABOUT PLACEHOLDER";
 
+    // Remember to prevent default on send button!
+
     content.appendChild(placeHolder);
 
 }
