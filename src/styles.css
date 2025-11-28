@@ -124,6 +124,7 @@ Element classes have which pages use them specified above their styles
   color: white;
 }
 
+/* Used in: Home, Menu, About */
 section:nth-child(n) {
   margin-bottom: 5vw;
 
@@ -133,11 +134,12 @@ section:nth-child(n) {
   align-items: center;
 }
 
+/* Used in: Home, Menu, About */
 section:last-child {
   margin-bottom: 0;
 }
 
-/* Used in: Home */
+/* Used in: Home, Menu, About */
 .page-header {
   margin-bottom: 2rem;
 
@@ -152,7 +154,7 @@ section:last-child {
   mask-image: radial-gradient(ellipse, black 40%, transparent 100%);
 }
 
-/* Used in: Home */
+/* Used in: Home, Menu, About */
 .sub-header {
   margin-bottom: 1rem;
 
@@ -160,14 +162,107 @@ section:last-child {
   text-align: center;
 }
 
-/* Used in: Home */
+/* Used in: Home, Menu, About */
 .description {
   font-size: clamp(1.2rem, 1.5vw, 2rem);
   text-align: center;
 }
 
 
+/* Styles for Menu items, used in: Menu */
+.prices {
+  margin-top: 1rem;
+  width: 100%;
 
+  display: flex;
+  flex-direction: row;
+
+  justify-content: space-around;
+}
+
+.price-header {
+  font-size: clamp(1.3rem, 1.6vw, 2.2rem);
+}
+
+.prices div {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+}
+
+.price {
+  font-size: clamp(1rem, 1.5vw, 1.5rem);
+}
+
+.courses-list {
+  margin-top: 3rem;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 5rem;
+  row-gap: 3rem;
+}
+
+@media (max-width: 70rem) {
+  .courses-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+.item-header {
+  margin-bottom: 0.5rem;
+
+  font-size: clamp(1.5rem, 2vw, 2.5rem); 
+  text-align: center;
+}
+
+.line-price {
+  margin-top: 0.5rem;
+
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+
+  text-align: center;
+}
+
+.line-price::before, .line-price::after {
+  content: '';
+  height: 3px;
+  flex: 1;
+
+  border-style: solid;
+  border-left: none;
+  border-right: none;
+  border-width: 1px;
+  border-color: white;
+}
+
+.drinks-menu {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 8rem;
+}
+
+@media (max-width: 70rem) {
+  .drinks-menu {
+    grid-template-columns: 1fr;
+  }
+}
+
+.drinks-header {
+  margin-top: 2rem;
+  margin-bottom: -2rem;
+
+  text-align: center;
+  font-size: clamp(1.5rem, 2.5vw, 3rem);
+}
+
+.drinks-list .courses-list {
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
 
 /* Styles for Contact section, used in: About */
 #content .contact-info {
