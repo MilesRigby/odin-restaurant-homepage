@@ -23,3 +23,7 @@ menuButton.addEventListener("click", () => { menuPage(); })
 // Get home button working in navbar, using the homePage module to construct its content
 const aboutButton = document.querySelector("#nav-about");
 aboutButton.addEventListener("click", () => { aboutPage(); })
+
+
+// Send user to the homepage on loading the site
+homePage();

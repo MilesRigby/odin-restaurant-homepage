@@ -170,8 +170,12 @@ section:last-child {
 
 
 /* Styles for Contact section, used in: About */
-.contact-info {
+#content .contact-info {
   width: 100%;
+
+  display: unset;
+
+  align-items: unset;
 
   font-size: clamp(1rem, 1.3vw, 1.7rem);
 }
