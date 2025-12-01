@@ -11,19 +11,38 @@ import homePage from "./pages/home"; // home  page content
 import menuPage from "./pages/menu"; // menu  page content
 import aboutPage from "./pages/about"; // about page content
 
+// Function to move between pages
+function loadPage(pageName) {
+    switch (pageName) {
+        case "home":
+            homePage();
+            break;
+        case "menu":
+            menuPage();
+            break;
+        case "about":
+            aboutPage();
+            break;
+        default:
+            console.log("Unrocognised page name in loadPage() in index.js");
+    }
+
+    globalThis.scrollTo({ top: 0, left: 0, behavior: "smooth" });
+}
+
 
 // Get home button working in navbar, using the homePage module to construct its content
 const homeButton = document.querySelector("#nav-home");
-homeButton.addEventListener("click", () => { homePage(); })
+homeButton.addEventListener("click", () => { loadPage("home"); })
 
-// Get home button working in navbar, using the homePage module to construct its content
+// Get menu button working in navbar, using the menuPage module to construct its content
 const menuButton = document.querySelector("#nav-menu");
-menuButton.addEventListener("click", () => { menuPage(); })
+menuButton.addEventListener("click", () => { loadPage("menu"); })
 
-// Get home button working in navbar, using the homePage module to construct its content
+// Get about button working in navbar, using the aboutPage module to construct its content
 const aboutButton = document.querySelector("#nav-about");
-aboutButton.addEventListener("click", () => { aboutPage(); })
+aboutButton.addEventListener("click", () => { loadPage("about"); })
 
 
 // Send user to the homepage on loading the site
-homePage();
+loadPage("home");
