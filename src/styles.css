@@ -11,6 +11,8 @@
 }
 
 html {
+  scrollbar-gutter: stable;
+
   background-image: url(images/jason-leung-poI7DelFiVA-unsplash.jpg);
   background-size: cover;
   background-repeat: no-repeat;
