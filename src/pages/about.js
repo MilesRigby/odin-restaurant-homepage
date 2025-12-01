@@ -108,5 +108,5 @@ const aboutPage = () => {
 }
 
 
-// Export the function for constructing the home page's content as the module's default binding
+// Export the function for constructing the menu page's content as the module's default binding
 export default aboutPage;

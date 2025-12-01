@@ -26,4 +26,4 @@ aboutButton.addEventListener("click", () => { aboutPage(); })
 
 
 // Send user to the homepage on loading the site
-// homePage();
+homePage();
