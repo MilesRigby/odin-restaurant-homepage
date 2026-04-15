@@ -338,7 +338,7 @@ const menuPage = () => {
 
     subHeader = document.createElement("h2");
     subHeader.className = "sub-header";
-    subHeader.innerText = "Distinctive Desserts";
+    subHeader.innerText = "Distinctive Drinks";
     drinksSection.appendChild(subHeader);
 
     description = document.createElement("p");
