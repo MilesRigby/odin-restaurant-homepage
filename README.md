@@ -1,5 +1,5 @@
 # odin-restaurant-homepage
-An project built with npm/webpack. The Odin Project instructs to load all DOM content from JavaScript, using only a "content" div in HTML.
+A project built with npm/webpack. The Odin Project instructs to load all DOM content from JavaScript, using only a "content" div in HTML.
 
 This is a single page application, containing buttons for navigation between the Home, Menu, and About sections for the restaurant. There are no other features and most of the content is dummy content made using Lorem Ipsum
 
