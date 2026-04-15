@@ -22,3 +22,5 @@ styles.css - Contains all styles for the webpage. Different pages often use the 
 /images - A directory containing a pair of images:
  - jason-leung-poI7DelFiVA-unsplash.jpg, a photo by Jason Leung on Unsplash.
  - brian-wegman-QtLYiB6P-KM-unsplash.jpg, a photo by Brian Wegman on Unsplash.
+
+Site viewable at github pages, link: https://milesrigby.github.io/odin-restaurant-homepage/
